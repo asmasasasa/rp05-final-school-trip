@@ -18,12 +18,12 @@ How to add a change:
 
 Team:
 
-Yasmin AlJuhani, Product Owner
+Yasmin AlJuhani -  Product Owner - @gasmen7754-debug
 
-Dema Bandar, Product Owner
+Dema Bandar - Product Owner - @deemad718-lgtm
 
-Asma Alsayed, QA Tester
+Asma Alsayed - QA Tester - @asmasasasa
 
-Jana Albulaihish, Software Developer
+Jana Albulaihish - Software Developer - @mnklw1092-lang
 
-Hanan Shaqir, QA Engineer
+Hanan Shaqir - QA Engineer - @hanan99-aj1
