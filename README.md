@@ -4,10 +4,12 @@ This product helps students book a seat on a school trip.
 
 How to use it:
 
-1. Choose the school trip.
-2. Press Book.
-3. Get parental consent within 48 hours.
-   
+1. Open the school trip booking form and enter your student details and parent consent status. Parental consent must be given within 48 hours.
+
+2. Submit your booking before the 3-day cutoff to check seat availability.
+
+3. Check your returned status (`booked`, `waiting_list`, or `closed`) to confirm your next step.
+
 How to add a change:
 
 1. Create a branch from an issue.
