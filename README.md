@@ -4,6 +4,7 @@ This product helps students book a seat on a school trip.
 
 How to use it:
 
+
 1. Open the school trip booking form and enter your student details and parent consent status. Parental consent must be given within 48 hours.
 
 2. Submit your booking before the 3-day cutoff to check seat availability.
@@ -11,6 +12,7 @@ How to use it:
 3. Check your returned status (`booked`, `waiting_list`, or `closed`) to confirm your next step.
 
 How to add a change:
+
 
 1. Create a branch from an issue.
 2. Commit your change and open a pull request.
